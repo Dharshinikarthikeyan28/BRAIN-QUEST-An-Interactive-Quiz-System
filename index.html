@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrainQuest - Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🧠 BrainQuest</h1>
+        <p class="subtitle">Test Your Knowledge!</p>
+
+        <!-- Topic Selection -->
+        <div id="topic-section">
+            <h2>Choose Your Topic</h2>
+
+            <select id="topic">
+                <option value="">Select a Topic</option>
+                <option value="gk">General Knowledge</option>
+                <option value="science">Science</option>
+                <option value="technology">Technology</option>
+            </select>
+
+            <button onclick="startQuiz()">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Section -->
+        <div id="quiz-section" class="hide">
+            <h2 id="question-number"></h2>
+            <h3 id="question"></h3>
+
+            <div id="options"></div>
+
+            <button id="next-btn" onclick="nextQuestion()">
+                Next Question
+            </button>
+        </div>
+
+        <!-- Result Section -->
+        <div id="result-section" class="hide">
+            <h2>Quiz Completed!</h2>
+            <h3 id="score"></h3>
+            <p id="message"></p>
+
+            <button onclick="restartQuiz()">Play Again</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
